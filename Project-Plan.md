@@ -30,8 +30,8 @@ Welcome to the SpaceEngineers SerialComms wiki!
 * Create new or leverage existing library functions for encoding decoding of serial data on the Microcontroller
 
 ### Hardware
-* Prepare Demo of working device that read a single game value and display it.
-* Prepare Demo of working device sends a control change to the Game for API Processing. (Toggle Emergency Reactor ON/OFF)
+* Prepare Demo of working device that reads a single game value and display it.
+* Prepare Demo of working device that sends a control change to the Game for API Processing. (Toggle Emergency Reactor ON/OFF)
 * Prepare Fully functional device using all available API data(Health, O2, Ship Power details, etc and toggles for various inputs)
 * Prepare Component lists for projects
 * Link to Demo/Tutorial videos
