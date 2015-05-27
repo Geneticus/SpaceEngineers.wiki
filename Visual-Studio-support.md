@@ -1,6 +1,9 @@
+#### Visual Studio 2015
+- The release candidate is available for preview, but not recommended at this time.
+
 #### Visual Studio 2013
-- recommended IDE
-- [Visual Studio 2013 Community Edition] (https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs#d-community) is free for individuals and small teams
+- **recommended IDE**
+- [Visual Studio 2013 Community Edition] (https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs#d-community) is free for individuals and small teams.
 
 #### Visual Studio 2012
 - it may be necessary to install [VC++ 2013 redists](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
